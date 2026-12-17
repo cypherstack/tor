@@ -1,17 +1,17 @@
 {
-  "release": "bdccea9785ab",
-  "date": "2026-10-30",
+  "release": "63ad4faaa3f6",
+  "date": "2026-12-17",
   "files": {
-    "aarch64-apple-darwin/libtor_ffi_plugin.dylib": "5ad0c311ed4da79247c8e2dc645d8a9944431f77c0f45fb5b750a919e2d45d2c",
-    "aarch64-apple-ios-sim/libtor_ffi_plugin.dylib": "b76b916c06922fa185d9b1e8e696d8814aeac00a412c5bd5208d9887035daaa4",
-    "aarch64-apple-ios/libtor_ffi_plugin.dylib": "31ce202a0354b1a018247aa514d8273021dbfe3f52b3498cd7e4f2f45b219906",
-    "aarch64-linux-android/libtor_ffi_plugin.so": "841172a1bac55d8bffef8c79341a60d72c28024db488637e440d7b5f92987aec",
-    "aarch64-unknown-linux-gnu/libtor_ffi_plugin.so": "36e26458a52921db137c49a08a01e650ba1a3cd57067a7a613724e473efe9897",
-    "armv7-linux-androideabi/libtor_ffi_plugin.so": "fd67eb4ed118d8d834f9b564e2d33a3336be17a0d58a20ba41fe5f51ae31246c",
-    "x86_64-apple-darwin/libtor_ffi_plugin.dylib": "828edc5ead111d7441eef4f314fa71307031a95cfb433e32987fc59f81faf529",
-    "x86_64-apple-ios/libtor_ffi_plugin.dylib": "37cb0a4686e6b943099b04a6d32e8648b2861b004edf75e9c041e93dea61818c",
-    "x86_64-linux-android/libtor_ffi_plugin.so": "1bd6a8ac0df51b0c479d6c831a5ae790d720de2b82b18830c8755067001b43b4",
-    "x86_64-pc-windows-msvc/tor_ffi_plugin.dll": "269fc580023948afc0be640d19bbc419a8cb49689c071702de6f404b5d4feaf1",
-    "x86_64-unknown-linux-gnu/libtor_ffi_plugin.so": "63d545aa4840766791043f8e55c48e30c237445499600e1fdf661d07f370e12c"
+    "aarch64-apple-darwin/libtor_ffi_plugin.dylib": "4a4a7b5fc1c6c0b741a8330b68c2c4e9f8978cc5c5ca4746bd9ae0a5cd243c82",
+    "aarch64-apple-ios-sim/libtor_ffi_plugin.dylib": "a1f11800e995d29a411a90e043f42d09cb3b320efe6c816912ac098b0ce07a27",
+    "aarch64-apple-ios/libtor_ffi_plugin.dylib": "6713af067eab04c18cea1dc0eb4fc3f9b41d3efa3e547727051ebe565f4680e2",
+    "aarch64-linux-android/libtor_ffi_plugin.so": "c6e1dbc568582d7d21abcf8796268604d88fb19c48207f8b72b39d2a1b6f4965",
+    "aarch64-unknown-linux-gnu/libtor_ffi_plugin.so": "8887ecf970b691899269d7a78df4b29f7ed6d87e8e11d7438308758675aa7652",
+    "armv7-linux-androideabi/libtor_ffi_plugin.so": "cf5c6f877708a624486c3d18b7d9e4534977a8a0b25d1018dc9c6937d8352c3f",
+    "x86_64-apple-darwin/libtor_ffi_plugin.dylib": "f874ae07929174f2f30e41a4dd76751ea3f7ebdbfa5897e2db15a8a08e0984e1",
+    "x86_64-apple-ios/libtor_ffi_plugin.dylib": "b9a92fd420b0eb8aa01d74b38c6ce32613003becca19bcce91e05242d3563b2d",
+    "x86_64-linux-android/libtor_ffi_plugin.so": "7f790e675af7f19c59cb5d75988f159f7bc38d62591f3346b01eb59aaa1bec21",
+    "x86_64-pc-windows-msvc/tor_ffi_plugin.dll": "c39b4e2cc5f51afb6591bf064dc79e691527cb7428830921ddc730183632c70c",
+    "x86_64-unknown-linux-gnu/libtor_ffi_plugin.so": "5f0f29b4e84ecf32753782ecee78dd0def88bcf4aab9d42b7481b35ee2505c66"
   }
 }

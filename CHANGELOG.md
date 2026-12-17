@@ -1,5 +1,10 @@
 ## Unreleased
 
+* Update Arti to 2.9.0 and its supporting crates to 0.49.0. The native
+  build now uses curve25519-dalek 5.1.0, libsqlite3-sys 0.40.0,
+  serde_json 1.0.157 and url 2.5.9 to address five RustSec advisories.
+* Remove the local Windows clock workaround. Both Arti and the regression
+  test use saturating-time 0.6.0, which includes the fix.
 * Use dnix 0.1.0 from pub.dev and pin the native build and CI to the
   matching release commit.
 * Update dnix to support native Windows source and development builds through
