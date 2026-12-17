@@ -1,5 +1,12 @@
 ## Unreleased
 
+* Update Arti to 2.9.0 and its supporting crates to 0.49.0. The native
+  build now uses curve25519-dalek 5.1.0, libsqlite3-sys 0.40.0,
+  serde_json 1.0.157 and url 2.5.9 to address five RustSec advisories.
+* Remove the local Windows clock workaround. Both Arti and the regression
+  test use saturating-time 0.6.0, which includes the fix.
+* Use dnix 0.1.0 from pub.dev and pin the native build and CI to the
+  matching release commit.
 * Update dnix to support native Windows source and development builds through
   WSL2, including the `wsl_distribution` user define and fixes for paths
   containing percent escapes. Source builds still verify the existing
@@ -12,8 +19,8 @@
   `native_build`, `prebuilt_manifest_url` and `prebuilt_manifest_sha256` user
   defines are no longer read: pinning this package's commit pins its
   libraries.
-* Every change is built on four hosts, which must produce the bytes
-  `dnix.lock` records; the default branch publishes the release it names.
+* When native build inputs change, CI checks the outputs from four hosts
+  against `dnix.lock`. The default branch publishes the release it names.
 * Bump tokio to 1.54.1, async-compression to 0.4.51 (zstd 0.14 with
   zstd-safe 8.2.0, liblzma in place of xz2) and ctutils to 0.4.7, which
   clears the RustSec advisories against tokio 1.50, zstd-safe 7.1, zstd-sys
